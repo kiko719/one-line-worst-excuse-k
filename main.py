@@ -9,7 +9,7 @@ library only; deterministic; exits 0.
 
 import os
 
-LINE = "I read all three paragraphs twice, nodded at every point, then replied 'k' because my thumb got tired halfway through agreeing with you."
+LINE = "I read all three paragraphs twice, agreed with every single word, then replied 'k' because my thumb filed for early retirement halfway through."
 
 
 def main():
